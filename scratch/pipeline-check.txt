@@ -1,0 +1,1 @@
+Pipeline check from the 3rdparty Claude container, 2026-12-11. Do not merge.
